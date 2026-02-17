@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UwU</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #ffe6f0;
+            margin: 0;
+        }
+
+        h1 {
+            color: #ff3399;
+            margin-bottom: 40px;
+            font-size: 48px;
+        }
+
+        button {
+            background-color: #ff66b3;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #ff1a75;
+            transform: scale(1.05);
+        }
+
+        /* Style de la facture */
+        #facture {
+            margin-top: 30px;
+            padding: 20px;
+            border: 2px solid #ff3399;
+            border-radius: 15px;
+            background-color: #fff0f5;
+            text-align: center;
+            display: none; /* invisible au départ */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        #facture h2 {
+            color: #ff3399;
+            margin-bottom: 10px;
+        }
+
+        /* Animation fade-in */
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+
+    <h1>UwU</h1>
+
+    <button onclick="valide()">Validé</button>
+    <button onclick="payer()">Payer 128,99€</button>
+    <button onclick="autre()">Autre</button>
+
+    <!-- Facture -->
+    <div id="facture">
+        <h2>Facture</h2>
+        <p>Produit : UwU Premium</p>
+        <p>Montant : 128,99€</p>
+        <p style="color: green; font-weight: bold;">Paiement réussi ✅</p>
+    </div>
+
+    <script>
+        function valide() {
+            alert("Bouton Validé cliqué ! ✅");
+        }
+
+        function payer() {
+            const facture = document.getElementById('facture');
+            facture.style.display = 'block';
+        }
+
+        function autre() {
+            alert("Bouton Autre cliqué ! 🤔");
+        }
+    </script>
+
+</body>
+</html>
